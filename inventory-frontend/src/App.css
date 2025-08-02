@@ -1,0 +1,31 @@
+:root {
+  --color-brown: #AA8D6F;
+  --color-dark-olive: #77674E;
+  --color-light-cream: #FFF6E9;
+  --color-slate-blue: #707DAA;
+  --color-dark-slate: #4E5877;
+}
+
+body {
+  background-color: var(--color-light-cream);
+  color: var(--color-dark-slate);
+}
+
+button {
+  background-color: var(--color-brown);
+  color: white;
+}
+
+button:hover {
+  background-color: var(--color-slate-blue);
+}
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
